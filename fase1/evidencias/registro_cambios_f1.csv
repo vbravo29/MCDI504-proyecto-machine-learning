@@ -1,0 +1,7 @@
+fecha,paso,cambio,evidencia
+2026-12-13,Definición y objetivos,Se completan con los acuerdos del equipo; el vivero se identifica como escenario hipotético.,fase1/F1_Definicion.ipynb
+2026-12-13,Carga existente,Se conserva íntegra la celda de Víctor y el contenido de iris.csv.,data/iris.csv
+2026-12-13,Exploración,"Se ejecutan info, describe, nulos, coincidencias y conteos.",fase1/tablas/
+2026-12-13,Visualizaciones,"Se exportan conteo, cuatro boxplots, composición y pairplot.",fase1/figuras/
+2026-12-13,Documentación y anexos,"Se crean el aporte Word, decisiones y correspondencia.",fase1/partes/parte_nayadeth.docx
+2026-12-13,Versionamiento,Base local 3dd64cb; los cambios de Nayadeth permanecen sin commit ni push.,fase1/evidencias/registro_cambios_f1.csv

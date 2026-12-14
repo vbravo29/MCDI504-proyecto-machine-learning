@@ -1,0 +1,7 @@
+decision,alternativa,motivo,efecto_o_estado
+Dataset Iris,Otro dataset tabular,Caso acordado por el equipo y recomendado por el docente; cuatro medidas y etiquetas disponibles,Carga e inspección de 150 filas
+Python y Jupyter,Otra herramienta de análisis,Continuidad con los materiales y librerías del curso,Versiones y salidas registradas
+Clasificación supervisada multiclase,"Regresión, clustering o refuerzo","La salida es una especie conocida, nominal, de tres categorías",Separación de X e y; comparación conceptual a cargo de Mauricio
+Conservar una coincidencia adicional,Eliminar la fila automáticamente,No hay identificador para establecer si es la misma flor; tratamiento se define en Fase 2,Se mantienen 150 observaciones y 50 por clase
+Medidas originales en cm,Normalizar toda la muestra en Fase 1,No se entrena un modelo; el escalamiento futuro deberá ajustarse dentro del entrenamiento,Datos sin transformar
+Repositorio por fases,Guardar archivos sin estructura,"Vincular datos, notebook, figuras y documento de cada responsable",Rutas relativas y tablas exportadas

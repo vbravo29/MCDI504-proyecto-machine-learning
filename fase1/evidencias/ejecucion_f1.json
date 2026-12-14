@@ -1,0 +1,46 @@
+{
+  "fecha_ejecucion": "2026-12-13",
+  "fase": "F1",
+  "enfoque": "supervisado: clasificacion multiclase",
+  "modelos_entrenados": 0,
+  "dimensiones": [
+    150,
+    5
+  ],
+  "caracteristicas": [
+    "sepal_length",
+    "sepal_width",
+    "petal_length",
+    "petal_width"
+  ],
+  "objetivo": "especie",
+  "clases": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "conteo_clases": {
+    "setosa": 50,
+    "versicolor": 50,
+    "virginica": 50
+  },
+  "nulos_totales": 0,
+  "duplicados_adicionales": 1,
+  "sha256_iris_csv": "f7836c3f46d758801ce9c147ca4e08113c6a8cbbdf53d23c5697957d9d32366e",
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.10.0",
+    "ipykernel": "7.4.0"
+  },
+  "repositorio": "https://github.com/vbravo29/MCDI504-proyecto-machine-learning",
+  "limitaciones": [
+    "Caso de vivero hipotético",
+    "Dataset pequeño de referencia",
+    "No se estima desempeño predictivo",
+    "Tratamiento del duplicado pendiente de Fase 2"
+  ]
+}
