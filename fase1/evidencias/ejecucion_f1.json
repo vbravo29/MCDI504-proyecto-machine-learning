@@ -1,5 +1,5 @@
 {
-  "fecha_ejecucion": "2026-12-13",
+  "fecha_ejecucion": "2026-12-14",
   "fase": "F1",
   "enfoque": "supervisado: clasificacion multiclase",
   "modelos_entrenados": 0,
@@ -28,12 +28,13 @@
   "duplicados_adicionales": 1,
   "sha256_iris_csv": "f7836c3f46d758801ce9c147ca4e08113c6a8cbbdf53d23c5697957d9d32366e",
   "entorno": {
-    "python": "3.12.14",
-    "numpy": "2.5.5",
-    "pandas": "3.1.2",
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
     "matplotlib": "3.11.2",
     "seaborn": "0.13.2",
-    "scikit-learn": "1.10.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
     "ipykernel": "7.4.0"
   },
   "repositorio": "https://github.com/vbravo29/MCDI504-proyecto-machine-learning",
@@ -41,6 +42,7 @@
     "Caso de vivero hipotético",
     "Dataset pequeño de referencia",
     "No se estima desempeño predictivo",
-    "Tratamiento del duplicado pendiente de Fase 2"
+    "Tratamiento del duplicado pendiente de Fase 2",
+    "Codificación de la especie solo exploratoria"
   ]
 }

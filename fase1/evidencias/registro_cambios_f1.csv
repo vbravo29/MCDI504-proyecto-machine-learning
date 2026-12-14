@@ -6,3 +6,6 @@ fecha,paso,cambio,evidencia
 2026-12-13,Documentación y anexos,"Se crean el aporte Word, decisiones y correspondencia.",fase1/partes/parte_nayadeth.docx
 2026-12-13,Versionamiento,"Se actualiza desarrollo desde origin/desarrollo, se incorpora el avance previo de Víctor y se publica el aporte de Nayadeth en el commit 69eb80a.",Rama desarrollo; commit 69eb80a
 2026-12-13,Revisión del aporte,"Se contrasta el notebook, la documentación y los anexos con la rúbrica; se actualiza la trazabilidad de Git y se corrigen el título de la tabla B2 y notas de coordinación del Word.",fase1/partes/parte_nayadeth.docx; fase1/F1_Definicion.ipynb
+2026-12-14,Revisión de las partes,Se revisan las partes de cada integrante y se unifica la descripción de la fila repetida como fila idéntica que se conserva.,fase1/partes/
+2026-12-14,Análisis complementario,"Se agregan la matriz de correlación de Pearson, sus p-valores y una normalización MinMax exploratoria según el apunte de código de la Fase 1; se quitan los números de figura de los títulos de los gráficos.",fase1/F1_Definicion.ipynb; fase1/tablas; fase1/figuras
+2026-12-14,Informe final,Se integran las tres partes en la plantilla institucional.,fase1/informe/MCDI504_S1_1_GRUPO5.docx

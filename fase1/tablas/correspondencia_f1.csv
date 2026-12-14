@@ -1,8 +1,8 @@
 apartado_informe,seccion_notebook,archivo_o_estado
-1 y 2 (Víctor),1 y 2,fase1/F1_Definicion.ipynb
-3 (Víctor),5,fase1/F1_Definicion.ipynb
-4 (Mauricio),3,fase1/partes/parte_mauricio.docx (pendiente de integrar)
-5 (Nayadeth),4 y 5,fase1/F1_Definicion.ipynb; fase1/tablas; fase1/figuras
-6 (Mauricio),"1, 3 y 5 delimitan el caso",fase1/partes/parte_mauricio.docx (pendiente de integrar)
-7 (Nayadeth),Registro de decisiones,fase1/tablas/decisiones_f1.csv; fase1/evidencias/ejecucion_f1.json
-Anexos A a E,4.2 a 4.6,fase1/tablas; fase1/figuras
+II y III,1 y 2,fase1/F1_Definicion.ipynb
+IV,5,fase1/F1_Definicion.ipynb
+V,3,fase1/partes/diagrama_kdd.png
+VI,4 y 5,fase1/F1_Definicion.ipynb; fase1/tablas; fase1/figuras
+VII,"1, 3 y 5 delimitan el caso",fase1/F1_Definicion.ipynb
+VIII,Registro de decisiones,fase1/tablas/decisiones_f1.csv; fase1/evidencias/ejecucion_f1.json
+XI Anexos,4.2 a 4.7,fase1/tablas; fase1/figuras

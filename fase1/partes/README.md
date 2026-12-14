@@ -11,9 +11,9 @@ Cada uno avanza lo antes posible y avisa en el grupo cuando termine.
 
 | Integrante | Apartados | Instrucciones | Estado | Qué falta |
 |---|---|---|---|---|
-| Víctor | Portada, índice, 1, 2, 3, 8, Referencias y carga del dataset en el notebook | `parte_victor.md` | Redactado (`parte_victor.docx`) y carga del dataset lista | Nombre del docente, plantilla institucional, ensamblaje y entrega |
-| Mauricio | 4 y 6 | `parte_mauricio.md` | Sin iniciar | Diagrama KDD, tabla de función del modelo por etapa, tabla de los 3 tipos de aprendizaje, comparación con K-means y refuerzo. Entregar `parte_mauricio.docx` y `diagrama_kdd.png` |
-| Nayadeth | 5, 7 y Anexos, más exploración en el notebook | `parte_nayadeth.md` | Completado el 13 de diciembre en desarrollo: notebook ejecutado, Word y anexos | Revisar con el equipo y entregar a Víctor para el ensamblaje |
+| Víctor | Portada, índice, II, III, IV, IX, X y carga del dataset en el notebook. Ensamblaje y entrega | `parte_victor.md` | Informe final ensamblado en `fase1/informe/MCDI504_S1_1_GRUPO5.docx` | Exportar a PDF, unir `desarrollo` en `main` y subir a Canvas |
+| Mauricio | 4 y 6 | `parte_mauricio.md` | Entregado y revisado (`parte_mauricio.docx`, `diagrama_kdd.png`) | Nada |
+| Nayadeth | 5, 7 y Anexos, más exploración en el notebook | `parte_nayadeth.md` | Entregado y revisado (notebook ejecutado, `parte_nayadeth.docx`, figuras y tablas) | Nada |
 
 ---
 

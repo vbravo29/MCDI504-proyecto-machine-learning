@@ -18,10 +18,13 @@
 - [x] 8. Conclusiones
 - [x] Referencias
 - [x] Celda de carga de Iris en el notebook y `data/iris.csv` (150 filas, 5 columnas)
-- [ ] Nombre del docente en la portada
-- [ ] Pasar el texto a la plantilla institucional
-- [ ] Ensamblaje con las partes de Mauricio y Nayadeth
-- [ ] PDF final y entrega
+- [x] Nombre del docente en la portada
+- [x] Pasar el texto a la plantilla institucional
+- [x] Ensamblaje con las partes de Mauricio y Nayadeth (`fase1/informe/MCDI504_S1_1_GRUPO5.docx`)
+- [x] Correlación, p-valores y normalización exploratoria en el notebook (sección 4.7)
+- [ ] Exportar `MCDI504_S1_1_GRUPO5.pdf` desde Word
+- [ ] Unir `desarrollo` en `main`
+- [ ] Subir el PDF a Canvas
 
 ## Ensamblaje
 
