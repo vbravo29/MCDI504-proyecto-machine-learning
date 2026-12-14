@@ -4,4 +4,5 @@ fecha,paso,cambio,evidencia
 2026-12-13,Exploración,"Se ejecutan info, describe, nulos, coincidencias y conteos.",fase1/tablas/
 2026-12-13,Visualizaciones,"Se exportan conteo, cuatro boxplots, composición y pairplot.",fase1/figuras/
 2026-12-13,Documentación y anexos,"Se crean el aporte Word, decisiones y correspondencia.",fase1/partes/parte_nayadeth.docx
-2026-12-13,Versionamiento,Base local 3dd64cb; los cambios de Nayadeth permanecen sin commit ni push.,fase1/evidencias/registro_cambios_f1.csv
+2026-12-13,Versionamiento,"Se actualiza desarrollo desde origin/desarrollo, se incorpora el avance previo de Víctor y se publica el aporte de Nayadeth en el commit 69eb80a.",Rama desarrollo; commit 69eb80a
+2026-12-13,Revisión del aporte,"Se contrasta el notebook, la documentación y los anexos con la rúbrica; se actualiza la trazabilidad de Git y se corrigen el título de la tabla B2 y notas de coordinación del Word.",fase1/partes/parte_nayadeth.docx; fase1/F1_Definicion.ipynb
