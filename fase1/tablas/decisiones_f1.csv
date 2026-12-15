@@ -1,0 +1,8 @@
+decision,alternativa,motivo,efecto_o_estado
+Dataset Iris,Otro dataset tabular,Caso acordado por el equipo y recomendado por el docente; cuatro medidas y etiquetas disponibles,Carga e inspección de 150 filas
+Python y Jupyter,Otra herramienta de análisis,Continuidad con los materiales y librerías del curso,Versiones y salidas registradas
+Clasificación supervisada multiclase,"Regresión, clustering o refuerzo","La salida es una especie conocida, nominal, de tres categorías",Separación de X e y; comparación conceptual en el apartado VII del informe
+Conservar la fila repetida,Eliminar la fila automáticamente,No hay identificador para establecer si es la misma flor; tratamiento se define en Fase 2,Se mantienen 150 observaciones y 50 por clase
+"Codificar la especie de forma temporal (1, 2 y 3)",Calcular correlaciones solo entre medidas,"Incluir la especie en la matriz de Pearson como apoyo exploratorio, según el apunte de código de la Fase 1",df_codificado en la sección 4.7; la especie se mantiene nominal en df e y
+Normalización MinMax exploratoria sobre una copia,No escalar en Fase 1,"Observar las medidas en una escala común; sin partición, el escalador definitivo se ajustará con el entrenamiento en Fase 2",df_normalizado en la sección 4.7; df conserva centímetros
+Repositorio por fases,Guardar archivos sin estructura,"Vincular datos, notebook, figuras, tablas e informe de cada fase",Rutas relativas y tablas exportadas
